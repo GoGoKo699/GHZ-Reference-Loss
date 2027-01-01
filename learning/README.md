@@ -49,3 +49,13 @@ The first 11 milestones develop the background needed to answer “What must a d
 | M30 · M29 | Which resource supports a chosen visibility? | Combine the finite partition theorem with the depth and attenuation scales for an intact signal. [Model](../science/result.md) |
 
 [Overview](../README.md) · [Scientific context](../references/README.md)
+
+<a name="average-budget"></a>
+
+## Mean photons and rare bright references
+
+At fixed attenuation and product depth, can a mean budget of one photon per site avoid exponentially small visibility?
+
+**Solution.** Use the same classical lottery at every site. On a fraction of order 1/n of all trials supply a reference with order n photons per site, otherwise supply vacuum. The bright trials have constant contrast and the rest score as fair guesses. All trials and all photons enter the averages.
+
+[Full argument](../science/average-budget.md) · [Check the calculation](../verification/check_average_budget.py)

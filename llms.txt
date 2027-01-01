@@ -6,3 +6,7 @@
 - learning/README.md links the source bridge and the 30 milestones.
 - references/README.md identifies earlier results and their relation to this work.
 - verification/README.md explains the finite checks. Run python3 verification/check.py from the repository root.
+
+Mean photons and rare bright references
+For depth at most half the site count, a mean photon constraint replaces the exponential visibility penalty by a linear small-budget law in the ratio to the fixed-contrast photon scale.
+Read science/average-budget.md for the proof, learning/README.md for the exercise and verification/README.md for the check.

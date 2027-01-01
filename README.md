@@ -1,0 +1,28 @@
+# Reading the GHZ sign with lossy distributed references
+
+**How much of a phase standard must reach each laboratory to read the sign of an n-qubit GHZ state? Reference entanglement can reduce the lossless photon cap to a constant.** Fixed nonzero attenuation restores a linear cost even at full entanglement depth.
+
+With b≥1 photons per site allowed in the reference, depth d across sites and reference transmissivity η bounded away from zero, optimal visibility V satisfies
+
+```math
+-\log V=\Theta\!\left(\frac{n}{db^2}+\frac{n(1-\eta)}{\eta b}\right).
+```
+
+Visibility is twice the probability of correctly reading the sign minus one. The signal travels intact. Each laboratory experiences an independent unknown phase shared by its signal and local reference. A joint detector on the phase-averaged input cannot beat the local protocol.
+
+## How it works
+
+Prepare groups of up to d sites with matched number amplitudes. The optimal amplitudes come from a tridiagonal matrix involving the overlap of neighboring loss distributions. Local interference within equal-charge sectors and one parity suffice.
+
+## Read and reproduce
+
+- [Model and main result](science/result.md)
+- [Loss scales and the transition between them](science/attenuation.md)
+- [Learning guide and 30 milestones](learning/README.md) · [Scientific context](references/README.md)
+- [Verification guide](verification/README.md) · [Reader map](llms.txt)
+
+Run `python3 verification/check.py` from the repository root with Python 3.10 or later and NumPy.
+
+## Purpose and contact
+
+This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

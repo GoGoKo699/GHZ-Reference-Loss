@@ -30,3 +30,7 @@ Run `python3 verification/check_coarse_count.py` with NumPy. The [code](check_co
 ```text
 18 crossed-pair laws passed. Two-site TV before blur 0.25, dephased 0.
 ```
+
+## What survives loss at full reference depth?
+
+From the project root run `python3 verification/check_full_depth_mean.py` with assertions enabled. Expect `OK` on the final line. The [derivation](../science/full-depth-mean.md) explains the finite example and its limits.

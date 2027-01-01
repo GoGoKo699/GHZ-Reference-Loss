@@ -2,7 +2,7 @@
 
 ## Source bridge
 
-[S. D. Bartlett, T. Rudolph and R. W. Spekkens, Reference frames, superselection rules, and quantum information, arXiv v3 (2007)](https://arxiv.org/pdf/quant-ph/0610030v3)
+[S. D. Bartlett, T. Rudolph and R. W. Spekkens, Reference frames, superselection rules, and quantum information, arXiv v3 (2007)](https://arxiv.org/pdf/quant-ph/0610030)
 
 Sections II.B and IV.A explain the photon-number rule and relational phase. Apply their phase average independently at every station. A coherence between the two GHZ branches then needs an opposite one-photon shift in every reference. The analysis below tracks that coherence through loss.
 
@@ -13,9 +13,9 @@ The first 11 milestones develop the background needed to answer “What must a d
 | Step and dependency | Question | Understanding target and source |
 |---|---|---|
 | M01 · start | What distinguishes the two GHZ signs? | The two density matrices differ in the cross terms between the vacuum and fully excited signals. [Model](../science/result.md) |
-| M02 · M01 | Why is a local phase standard needed? | A rotation changes these cross terms while leaving the two signal populations unchanged. [Source](https://arxiv.org/pdf/quant-ph/0610030v3) |
-| M03 · M02 | How does averaging remove inaccessible information? | The local phase average preserves matrix elements of equal local total charge. [Source](https://arxiv.org/pdf/quant-ph/0610030v3) |
-| M04 · M03 | How can a reference restore a cross term? | Match one gained signal excitation to one lost reference excitation at the same site. [Source](https://arxiv.org/pdf/quant-ph/0610030v3) |
+| M02 · M01 | Why is a local phase standard needed? | A rotation changes these cross terms while leaving the two signal populations unchanged. [Source](https://arxiv.org/pdf/quant-ph/0610030) |
+| M03 · M02 | How does averaging remove inaccessible information? | The local phase average preserves matrix elements of equal local total charge. [Source](https://arxiv.org/pdf/quant-ph/0610030) |
+| M04 · M03 | How can a reference restore a cross term? | Match one gained signal excitation to one lost reference excitation at the same site. [Source](https://arxiv.org/pdf/quant-ph/0610030) |
 | M05 · M04 | What is counted in the photon cap? | Sum reference photons across all modes at each site before attenuation. [Model](../science/result.md) |
 | M06 · M05 | How does loss act on a number state? | The total number lost is binomial even if many modes share the photons. [Model](../science/result.md) |
 | M07 · M06 | What correlations are allowed? | A depth-d reference can be mixed over groupings with at most d laboratories in each pure group. [Model](../science/result.md) |
@@ -46,7 +46,7 @@ The first 11 milestones develop the background needed to answer “What must a d
 | M27 · M26 | How does fixed loss remove the depth advantage? | The per-site log penalty adds over all n sites and dominates the path-length penalty. [Proof](../science/attenuation.md) |
 | M28 · M27 | When do both penalties compete? | Scale the group count against the square of the charge span and the total attenuation against b. [Proof](../science/attenuation.md) |
 | M29 · M28 | Why does an inverse-position potential emerge? | Interpolate the discrete difference energy and track the affinity term away from the singular endpoint. [Proof](../science/attenuation.md) |
-| M30 · M29 | Which resource supports a chosen visibility? | Combine the finite partition theorem with the depth and attenuation scales for an intact signal. [Model](../science/result.md) |
+| M30 · M29 | Which resource supports a chosen visibility? | Combine the depth and attenuation scales with the fraction retained by a blurred neutral count. Separate the reference grouping from the readout blocks. [Count protocol](../science/coarse-count.md) |
 
 [Overview](../README.md) · [Scientific context](../references/README.md)
 
@@ -59,3 +59,13 @@ At fixed attenuation and product depth, can a mean budget of one photon per site
 **Solution.** Use the same classical lottery at every site. On a fraction of order 1/n of all trials supply a reference with order n photons per site, otherwise supply vacuum. The bright trials have constant contrast and the rest score as fair guesses. All trials and all photons enter the averages.
 
 [Full argument](../science/average-budget.md) · [Check the calculation](../verification/check_average_budget.py)
+
+## One noisy sum
+
+Use the equal-charge alternatives of Bartlett, Rudolph and Spekkens, §II.B, Eq. (2.9), and §IV.A.1, Eqs. (4.3–4.4). A simultaneous phase rotation cannot change the relative sign of |0,1⟩ and |1,0⟩. A local comparison of these alternatives can therefore write a neutral bit.
+
+Take two stations with one shared reference proportional to |00⟩ + |11⟩. Let b = k = 1, d = 2 and η = 1/2. Why can the count reveal a sign even though neither site's reference has any off-diagonal element?
+
+**Calculation.** Both photons must survive on the excited side of the cross term. The two amplitude factors of √η leave a joint coherence η/2 = 1/4. The probabilities for counts 0, 1 and 2 are (5, 6, 5)/16 for plus and (3, 10, 3)/16 for minus. Both sites have fair individual signs. With Gaussian blur 1/2, the best decision on the count retains visibility about 0.1414. This finite value differs from the many-block prediction.
+
+[Follow the joint count distribution](../science/coarse-count.md) · [Try the crossed pairs](../verification/check_coarse_count.py)

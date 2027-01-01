@@ -10,3 +10,6 @@
 Mean photons and rare bright references
 For depth at most half the site count, a mean photon constraint replaces the exponential visibility penalty by a linear small-budget law in the ratio to the fixed-contrast photon scale.
 Read science/average-budget.md for the proof, learning/README.md for the exercise and verification/README.md for the check.
+
+With one Gaussian-blurred count
+Read science/coarse-count.md for the hard-cap protocol using neutral bits, the limiting visibility fraction and the photon requirement for a fixed target below that ceiling. The reference groups may cross readout blocks. See verification/check_coarse_count.py for finite examples.

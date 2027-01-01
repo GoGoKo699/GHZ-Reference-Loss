@@ -47,3 +47,5 @@ With b=1 and no loss, each group has visibility 1/2. At four sites the best prod
 Continue with [loss scales and the transition between them](attenuation.md).
 
 [Overview](../README.md) · [Model and theorem](result.md) · [Loss scales and the transition between them](attenuation.md) · [Sources](../references/README.md)
+
+For a receiver restricted to a single blurred sum of neutral output bits, see [encoding the local parity and setting the photon budget](coarse-count.md).

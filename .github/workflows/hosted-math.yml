@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'f838fa8f8b9c9c7174b24f017b1a0469dd1788bd'
+      CAPTURE_REVISION: '5bed6363212ec03d592265cf0b78ab893d3b278a'
       PROOF_PAGE: 'science/full-depth-mean.md'
     steps:
       - name: Check out validation helper source

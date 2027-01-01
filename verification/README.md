@@ -22,3 +22,11 @@ The script builds 27 full occupation-space matrices, compares their largest eige
 [Proof](../science/average-budget.md)
 
 Run `python3 verification/check_average_budget.py` from the repository root with NumPy. The test computes finite path optima using neighboring binomial affinities and verifies that a common bright-or-vacuum choice outperforms a fixed one-photon cap at the same mean. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.
+
+## Neutral bits
+
+Run `python3 verification/check_coarse_count.py` with NumPy. The [code](check_coarse_count.py) propagates vacuum loss on one to three entangled reference pairs spanning two different detector blocks. It traces each pair against the charge-preserving effects and collects the count after local parity amplification. The 18 cases compare both signs at three transmission values to the [count law](../science/coarse-count.md) with absolute tolerance 10⁻¹². Removing only the pair coherence leaves the single-site marginals intact and erases the sign. These checks test the encoding before Gaussian blur.
+
+```text
+18 crossed-pair laws passed. Two-site TV before blur 0.25, dephased 0.
+```

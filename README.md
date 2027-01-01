@@ -14,6 +14,12 @@ Visibility is twice the probability of correctly reading the sign minus one. The
 
 Prepare groups of up to d sites with matched number amplitudes. The optimal amplitudes come from a tridiagonal matrix involving the overlap of neighboring loss distributions. Local interference within equal-charge sectors and one parity suffice.
 
+## If only one noisy count reaches the receiver
+
+[GHZ-Readout-Resolution](https://github.com/GoGoKo699/GHZ-Readout-Resolution) supplies a bound on what disjoint blocks can encode in one blurred count. The same optical reference and local sign measurements used here attain the limiting fraction of visibility allowed by that bound, even when the reference links different readout blocks. With many complete blocks of k stations and Gaussian blur k/2, the fraction is about 37.08%.
+
+[Measurement protocol and photon budget](science/coarse-count.md) · [Worked example](learning/README.md#one-noisy-sum)
+
 ## Read and reproduce
 
 - [Model and main result](science/result.md)

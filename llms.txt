@@ -1,0 +1,8 @@
+# Reading the GHZ sign with lossy distributed references
+
+- README.md gives the question, resource model and headline result.
+- science/result.md defines the task and the claim. Visibility is twice the probability of correctly reading the sign minus one. The signal travels intact. Each laboratory experiences an independent unknown phase shared by its signal and local reference. A joint detector on the phase-averaged input cannot beat the local protocol.
+- science/attenuation.md develops the remaining proof. Loss scales and the transition between them.
+- learning/README.md links the source bridge and the 30 milestones.
+- references/README.md identifies earlier results and their relation to this work.
+- verification/README.md explains the finite checks. Run python3 verification/check.py from the repository root.

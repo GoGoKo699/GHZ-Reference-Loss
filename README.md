@@ -20,6 +20,12 @@ Prepare groups of up to d sites with matched number amplitudes. The optimal ampl
 
 [Measurement protocol and photon budget](science/coarse-count.md) · [Worked example](learning/README.md#one-noisy-sum)
 
+## What survives loss at full reference depth?
+
+With unrestricted reference depth and mean b photons per site, optimal GHZ sign visibility has order min(1,η^(n/2)√b + b/(1+n(1−η)/η)).
+
+[Derivation](science/full-depth-mean.md) · [Worked connection](learning/README.md) · [Finite check](verification/check_full_depth_mean.py)
+
 ## Read and reproduce
 
 - [Model and main result](science/result.md)

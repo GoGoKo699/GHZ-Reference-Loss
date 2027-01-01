@@ -69,3 +69,9 @@ Take two stations with one shared reference proportional to |00⟩ + |11⟩. Let
 **Calculation.** Both photons must survive on the excited side of the cross term. The two amplitude factors of √η leave a joint coherence η/2 = 1/4. The probabilities for counts 0, 1 and 2 are (5, 6, 5)/16 for plus and (3, 10, 3)/16 for minus. Both sites have fair individual signs. With Gaussian blur 1/2, the best decision on the count retains visibility about 0.1414. This finite value differs from the many-block prediction.
 
 [Follow the joint count distribution](../science/coarse-count.md) · [Try the crossed pairs](../verification/check_coarse_count.py)
+
+## What survives loss at full reference depth?
+
+Separate the vacuum component of a coherent reference from the branch that populates every site. An amplitude cross term can have square-root dependence on energy even when a rare bright pulse contributes only linearly.
+
+[Follow the argument](../science/full-depth-mean.md) · [Check the example](../verification/check_full_depth_mean.py)

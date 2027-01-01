@@ -13,3 +13,6 @@ Read science/average-budget.md for the proof, learning/README.md for the exercis
 
 With one Gaussian-blurred count
 Read science/coarse-count.md for the hard-cap protocol using neutral bits, the limiting visibility fraction and the photon requirement for a fixed target below that ceiling. The reference groups may cross readout blocks. See verification/check_coarse_count.py for finite examples.
+
+What survives loss at full reference depth?
+With unrestricted reference depth and mean b photons per site, optimal GHZ sign visibility has order min(1,η^(n/2)√b + b/(1+n(1−η)/η)). See science/full-depth-mean.md for the assumptions and proof, learning/README.md for the intuition and verification/check_full_depth_mean.py for the finite check.

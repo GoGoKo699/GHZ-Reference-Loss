@@ -23,6 +23,12 @@ Prepare groups of up to d sites with matched number amplitudes. The optimal ampl
 
 Run `python3 verification/check.py` from the repository root with Python 3.10 or later and NumPy.
 
+## Mean photons and rare bright references
+
+For depth at most half the site count, a mean photon constraint replaces the exponential visibility penalty by a linear small-budget law in the ratio to the fixed-contrast photon scale.
+
+[Derivation and scope](science/average-budget.md) · [Worked example](learning/README.md#average-budget) · [Finite check](verification/check_average_budget.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
